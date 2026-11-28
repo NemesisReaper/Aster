@@ -1,67 +1,9 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-11-27T21:17:21+00:00",
+  "updated_at": "2026-11-28T20:01:41+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
-    {
-      "id": "arxiv:2605.23904",
-      "arxiv_id": "2605.23904",
-      "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
-      "authors": [
-        "Yifan Yang",
-        "Ziyang Gong",
-        "Weiquan Huang",
-        "Qihao Yang",
-        "Ziwei Zhou",
-        "Zisu Huang",
-        "Yan Li",
-        "Xuemei Gao",
-        "Qi Dai",
-        "Bei Liu",
-        "Kai Qiu",
-        "Yuqing Yang",
-        "Dongdong Chen",
-        "Xue Yang",
-        "Chong Luo"
-      ],
-      "abstract": "Agent skills today are hand-crafted, generated one-shot, or evolved through loosely controlled self-revision, none of which behaves like a deep-learning optimizer for the skill, and none of which reliably improves over its starting point under feedback. We argue the skill should instead be trained as the external state of a frozen agent, with the same discipline that makes weight-space optimization reproducible. SkillOpt is, to our knowledge, the first systematic controllable text-space optimizer for agent skills: a separate optimizer model turns scored rollouts into bounded add/delete/replace edits on a single skill document, and an edit is accepted only when it strictly improves a held-out validation score. A textual learning-rate budget, rejected-edit buffer, and epoch-wise slow/meta update make skill training stable while adding zero inference-time model calls at deployment. Across six benchmarks, seven target models, and three execution harnesses (direct chat, Codex, Claude Code), SkillOpt is best or tied on all 52 evaluated (model, benchmark, harness) cells and beats every per-cell competitor among human, one-shot LLM, Trace2Skill, TextGrad, GEPA, and EvoSkill skills. On GPT-5.5 it lifts the average no-skill accuracy by +23.5 points in direct chat, by +24.8 inside the Codex agentic loop, and by +19.1 inside Claude Code. Transfer experiments further show that optimized skill artifacts retain value when moved across model scales, between Codex and Claude Code execution environments, and to a nearby math benchmark without further optimization.",
-      "category": "AI research",
-      "keywords": [
-        "Agents & tools",
-        "Evaluation"
-      ],
-      "upvotes": 219,
-      "published_at": "2026-05-21T20:00:00.000Z",
-      "hf_url": "https://huggingface.co/papers/2605.23904",
-      "arxiv_url": "https://arxiv.org/abs/2605.23904",
-      "pdf_url": "https://arxiv.org/pdf/2605.23904",
-      "discussion_url": "https://huggingface.co/papers/2605.23904",
-      "tldr_20_words": "",
-      "summary_25_words": "Agent skills today are hand-crafted, generated one-shot, or evolved through loosely controlled self-revision, none of which behaves like a deep-learning optimizer for the skill, and none of which reliably improves over its starting point under feedback. We argue the skill should instead be trained as the external state of a frozen agent, with the same discipline that makes weight-space optimization reproducible. SkillOpt is, to our knowledge, the first systematic controllable text-space optimizer for agent skills: a separate optimizer model turns scored rollouts into bounded add/delete/replace edits on a single skill document, and an edit is accepted only when it strictly improves a held-out validation score. A textual learning-rate budget, rejected-edit buffer, and epoch-wise slow/meta update make skill training stable while adding zero inference-time model calls at deployment. Across six benchmarks, seven target models, and three execution harnesses (direct chat, Codex, Claude Code), SkillOpt is best or tied on all 52 evaluated (model, benchmark, harness) cells and beats every per-cell competitor among human, one-shot LLM, Trace2Skill, TextGrad, GEPA, and EvoSkill skills. On GPT-5.5 it lifts the average no-skill accuracy by +23.5 points in direct chat, by +24.8 inside the Codex agentic loop, and by +19.1 inside Claude Code. Transfer experiments further show that optimized skill artifacts retain value when moved across model scales, between Codex and Claude Code execution environments, and to a nearby math benchmark without further optimization.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Agents & tools",
-        "Evaluation"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
-      }
-    },
     {
       "id": "arxiv:2508.19205",
       "arxiv_id": "2508.19205",
@@ -314,7 +256,7 @@
         "Memory & long context",
         "RL & feedback"
       ],
-      "upvotes": 170,
+      "upvotes": 171,
       "published_at": "2026-11-12T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2611.18397",
       "arxiv_url": "https://arxiv.org/abs/2611.18397",
@@ -342,8 +284,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 4,
-        "per_day": 4.0
+        "change": 1,
+        "per_day": 1.1
       }
     },
     {
@@ -386,7 +328,7 @@
         "Evaluation",
         "Reasoning"
       ],
-      "upvotes": 170,
+      "upvotes": 171,
       "published_at": "2026-03-17T13:01:35.000Z",
       "hf_url": "https://huggingface.co/papers/2603.16790",
       "arxiv_url": "https://arxiv.org/abs/2603.16790",
@@ -414,7 +356,7 @@
       "summary_source": "abstract",
       "upvote_velocity": {
         "change": 1,
-        "per_day": 1.0
+        "per_day": 1.1
       }
     },
     {
@@ -432,7 +374,7 @@
       "keywords": [
         "Agents & tools"
       ],
-      "upvotes": 168,
+      "upvotes": 169,
       "published_at": "2024-12-28T07:54:06.000Z",
       "hf_url": "https://huggingface.co/papers/2412.20138",
       "arxiv_url": "https://arxiv.org/abs/2412.20138",
@@ -458,8 +400,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": 1,
+        "per_day": 1.1
       }
     },
     {
@@ -509,12 +451,115 @@
         "change": 0,
         "per_day": 0.0
       }
+    },
+    {
+      "id": "arxiv:2610.22471",
+      "arxiv_id": "2610.22471",
+      "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
+      "authors": [
+        "SenseNova",
+        "Joint Research Team",
+        "Zhongang Cai",
+        "Ziang Cao",
+        "Tailai Chen",
+        "Han Chong Chua",
+        "Linjun Dai",
+        "Hanming Deng",
+        "Hokin Deng",
+        "Haiwen Diao",
+        "Chenjing Ding",
+        "Weichen Fan",
+        "Xiao Fu",
+        "Zerui Gong",
+        "Chenyang Gu",
+        "Zexin He",
+        "Zhi Hou",
+        "Bo Li",
+        "Qinyue Li",
+        "Quanzhou Li",
+        "Xiaowan Li",
+        "Zhichao Liao",
+        "Dahua Lin",
+        "Zilong Lin",
+        "Bo Liu",
+        "Chunxiao Liu",
+        "Pengfei Liu",
+        "Tianqi Liu",
+        "Ziwei Liu",
+        "Chen Change Loy",
+        "Lewei Lu",
+        "Jiapeng Luo",
+        "Yuexiao Ma",
+        "Liang Pan",
+        "Xingang Pan",
+        "Oscar Qian",
+        "Ziyi Shang",
+        "Yuyao Shao",
+        "Dawei Su",
+        "Dacheng Tao",
+        "Qingyi Tao",
+        "Quan Wang",
+        "Ruisi Wang",
+        "Xiaogang Wang",
+        "Ziyi Wang",
+        "Beichen Wen",
+        "Donghao Wu",
+        "Jiaxu Wu",
+        "Silei Wu",
+        "Xiaoming Wu",
+        "Zhonghua Wu",
+        "Hongcan Xiao",
+        "Weiye Xu",
+        "Atsushi Yamashita",
+        "Lei Yang",
+        "Zhe Yang",
+        "Baiqiao Yin",
+        "Wanqi Yin",
+        "Hanfei Zhao",
+        "Tianbo Zhong",
+        "Long Zhuo",
+        "Jing Zuo"
+      ],
+      "abstract": "GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask not only how capable GPT-6-Astra is, but what its capabilities imply for the field. First, we probe the limits of standalone GPT-6-Astra. We conduct a large-scale evaluation across 12 representative benchmarks spanning tabletop manipulation, humanoids, mobile platforms, and dexterous hands. Under a unified protocol that allows in-context learning (ICL) from training-set demonstrations and substantially increases the number of execution steps, GPT-6-Astra achieves unprecedented performance (Fig. 1). Future research may focus on improving 1) the generality of ICL 2) cost and execution time, 3) physical-state verification, 4) recovery from irreversible failures, and 5) long-horizon preservation of progress. Second, we study the agentic harness for embodied control. We identify that close-loop coordination between a high-level \"System 2\" reasoner (i.e., GPT-6-Astra) and a low-level \"System 1\" controller (e.g., π0.5) is costly but effective. Third, we examine GPT-6-Astra on real-world deployment. Our experiments on 8 robot configurations reveal substantial gaps: 1) robot demonstrations required for ICL are expensive to collect, and 2) it is implausible to trade longer execution for higher success rates with physical constraints. Fourth, we envision the next generation of embodied benchmarks. We develop a prototype that 1) derives tasks from real-world needs, 2) provides no in-domain demonstrations, and 3) judges agents on a world clock that keeps running while they deliberate. Taken together, our results suggest that GPT-6-Astra has largely crossed the threshold of embodied competence, but not yet that of practical embodied intelligence.",
+      "category": "AI research",
+      "keywords": [
+        "Evaluation"
+      ],
+      "upvotes": 132,
+      "published_at": "2026-10-14T20:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2610.22471",
+      "arxiv_url": "https://arxiv.org/abs/2610.22471",
+      "pdf_url": "https://arxiv.org/pdf/2610.22471",
+      "discussion_url": "https://huggingface.co/papers/2610.22471",
+      "tldr_20_words": "",
+      "summary_25_words": "GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask not only how capable GPT-6-Astra is, but what its capabilities imply for the field. First, we probe the limits of standalone GPT-6-Astra. We conduct a large-scale evaluation across 12 representative benchmarks spanning tabletop manipulation, humanoids, mobile platforms, and dexterous hands. Under a unified protocol that allows in-context learning (ICL) from training-set demonstrations and substantially increases the number of execution steps, GPT-6-Astra achieves unprecedented performance (Fig. 1). Future research may focus on improving 1) the generality of ICL 2) cost and execution time, 3) physical-state verification, 4) recovery from irreversible failures, and 5) long-horizon preservation of progress. Second, we study the agentic harness for embodied control. We identify that close-loop coordination between a high-level \"System 2\" reasoner (i.e., GPT-6-Astra) and a low-level \"System 1\" controller (e.g., π0.5) is costly but effective. Third, we examine GPT-6-Astra on real-world deployment. Our experiments on 8 robot configurations reveal substantial gaps: 1) robot demonstrations required for ICL are expensive to collect, and 2) it is implausible to trade longer execution for higher success rates with physical constraints. Fourth, we envision the next generation of embodied benchmarks. We develop a prototype that 1) derives tasks from real-world needs, 2) provides no in-domain demonstrations, and 3) judges agents on a world clock that keeps running while they deliberate. Taken together, our results suggest that GPT-6-Astra has largely crossed the threshold of embodied competence, but not yet that of practical embodied intelligence.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Evaluation"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": null,
+        "per_day": null
+      }
     }
   ],
   "trending_topics": [
     {
       "tag": "Agents & tools",
-      "count": 4
+      "count": 3
     },
     {
       "tag": "Vision & multimodal",
@@ -550,32 +595,32 @@
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-11-27T21:17:21+00:00"
+      "observed_at": "2026-11-28T20:01:41+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-11-27T21:17:21+00:00"
+      "observed_at": "2026-11-28T20:01:41+00:00"
     },
     {
       "arxiv_id": "2412.20138",
-      "upvotes": 168,
-      "observed_at": "2026-11-27T21:17:21+00:00"
+      "upvotes": 169,
+      "observed_at": "2026-11-28T20:01:41+00:00"
     },
     {
       "arxiv_id": "2605.03042",
       "upvotes": 158,
-      "observed_at": "2026-11-27T21:17:21+00:00"
+      "observed_at": "2026-11-28T20:01:41+00:00"
     },
     {
       "arxiv_id": "2508.19205",
       "upvotes": 188,
-      "observed_at": "2026-11-27T21:17:21+00:00"
+      "observed_at": "2026-11-28T20:01:41+00:00"
     },
     {
       "arxiv_id": "2611.18397",
-      "upvotes": 170,
-      "observed_at": "2026-11-27T21:17:21+00:00"
+      "upvotes": 171,
+      "observed_at": "2026-11-28T20:01:41+00:00"
     },
     {
       "arxiv_id": "2611.24738",
@@ -584,8 +629,8 @@
     },
     {
       "arxiv_id": "2603.16790",
-      "upvotes": 170,
-      "observed_at": "2026-11-27T21:17:21+00:00"
+      "upvotes": 171,
+      "observed_at": "2026-11-28T20:01:41+00:00"
     },
     {
       "arxiv_id": "2403.13372",
@@ -601,6 +646,11 @@
       "arxiv_id": "2605.23904",
       "upvotes": 219,
       "observed_at": "2026-11-27T21:17:21+00:00"
+    },
+    {
+      "arxiv_id": "2610.22471",
+      "upvotes": 132,
+      "observed_at": "2026-11-28T20:01:41+00:00"
     }
   ]
 }
