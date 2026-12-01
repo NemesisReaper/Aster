@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-11-29T20:30:37+00:00",
+  "updated_at": "2026-12-01T02:02:58+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
     {
@@ -46,62 +46,6 @@
       "tags": [
         "Agents & tools",
         "Evaluation"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
-      }
-    },
-    {
-      "id": "arxiv:2508.19205",
-      "arxiv_id": "2508.19205",
-      "title": "VibeVoice Technical Report",
-      "authors": [
-        "Zhiliang Peng",
-        "Jianwei Yu",
-        "Wenhui Wang",
-        "Yaoyao Chang",
-        "Yutao Sun",
-        "Li Dong",
-        "Yi Zhu",
-        "Weijiang Xu",
-        "Hangbo Bao",
-        "Zehua Wang",
-        "Shaohan Huang",
-        "Yan Xia",
-        "Furu Wei"
-      ],
-      "abstract": "This report presents VibeVoice, a novel model designed to synthesize\nlong-form speech with multiple speakers by employing next-token diffusion,\nwhich is a unified method for modeling continuous data by autoregressively\ngenerating latent vectors via diffusion. To enable this, we introduce a novel\ncontinuous speech tokenizer that, when compared to the popular Encodec model,\nimproves data compression by 80 times while maintaining comparable performance.\nThe tokenizer effectively preserves audio fidelity while significantly boosting\ncomputational efficiency for processing long sequences. Thus, VibeVoice can\nsynthesize long-form speech for up to 90 minutes (in a 64K context window\nlength) with a maximum of 4 speakers, capturing the authentic conversational\n``vibe'' and surpassing open-source and proprietary dialogue models.",
-      "category": "AI research",
-      "keywords": [
-        "Memory & long context",
-        "Generative models"
-      ],
-      "upvotes": 188,
-      "published_at": "2025-08-26T13:09:12.000Z",
-      "hf_url": "https://huggingface.co/papers/2508.19205",
-      "arxiv_url": "https://arxiv.org/abs/2508.19205",
-      "pdf_url": "https://arxiv.org/pdf/2508.19205",
-      "discussion_url": "https://huggingface.co/papers/2508.19205",
-      "tldr_20_words": "",
-      "summary_25_words": "This report presents VibeVoice, a novel model designed to synthesize\nlong-form speech with multiple speakers by employing next-token diffusion,\nwhich is a unified method for modeling continuous data by autoregressively\ngenerating latent vectors via diffusion. To enable this, we introduce a novel\ncontinuous speech tokenizer that, when compared to the popular Encodec model,\nimproves data compression by 80 times while maintaining comparable performance.\nThe tokenizer effectively preserves audio fidelity while significantly boosting\ncomputational efficiency for processing long sequences. Thus, VibeVoice can\nsynthesize long-form speech for up to 90 minutes (in a 64K context window\nlength) with a maximum of 4 speakers, capturing the authentic conversational\n``vibe'' and surpassing open-source and proprietary dialogue models.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Memory & long context",
-        "Generative models"
       ],
       "reasoning": "Not specified in the abstract.",
       "state_space_fusion": "Not specified in the abstract.",
@@ -314,7 +258,7 @@
         "Memory & long context",
         "RL & feedback"
       ],
-      "upvotes": 171,
+      "upvotes": 173,
       "published_at": "2026-11-12T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2611.18397",
       "arxiv_url": "https://arxiv.org/abs/2611.18397",
@@ -342,8 +286,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": 2,
+        "per_day": 1.6
       }
     },
     {
@@ -386,7 +330,7 @@
         "Evaluation",
         "Reasoning"
       ],
-      "upvotes": 171,
+      "upvotes": 172,
       "published_at": "2026-03-17T13:01:35.000Z",
       "hf_url": "https://huggingface.co/papers/2603.16790",
       "arxiv_url": "https://arxiv.org/abs/2603.16790",
@@ -413,8 +357,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": 1,
+        "per_day": 0.8
       }
     },
     {
@@ -432,7 +376,7 @@
       "keywords": [
         "Agents & tools"
       ],
-      "upvotes": 169,
+      "upvotes": 171,
       "published_at": "2024-12-28T07:54:06.000Z",
       "hf_url": "https://huggingface.co/papers/2412.20138",
       "arxiv_url": "https://arxiv.org/abs/2412.20138",
@@ -458,8 +402,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": 2,
+        "per_day": 1.6
       }
     },
     {
@@ -478,7 +422,7 @@
         "Vision & multimodal",
         "Reasoning"
       ],
-      "upvotes": 158,
+      "upvotes": 159,
       "published_at": "2026-05-03T20:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2605.03042",
       "arxiv_url": "https://arxiv.org/abs/2605.03042",
@@ -506,6 +450,109 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
+        "change": 1,
+        "per_day": 0.8
+      }
+    },
+    {
+      "id": "arxiv:2610.22471",
+      "arxiv_id": "2610.22471",
+      "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
+      "authors": [
+        "SenseNova",
+        "Joint Research Team",
+        "Zhongang Cai",
+        "Ziang Cao",
+        "Tailai Chen",
+        "Han Chong Chua",
+        "Linjun Dai",
+        "Hanming Deng",
+        "Hokin Deng",
+        "Haiwen Diao",
+        "Chenjing Ding",
+        "Weichen Fan",
+        "Xiao Fu",
+        "Zerui Gong",
+        "Chenyang Gu",
+        "Zexin He",
+        "Zhi Hou",
+        "Bo Li",
+        "Qinyue Li",
+        "Quanzhou Li",
+        "Xiaowan Li",
+        "Zhichao Liao",
+        "Dahua Lin",
+        "Zilong Lin",
+        "Bo Liu",
+        "Chunxiao Liu",
+        "Pengfei Liu",
+        "Tianqi Liu",
+        "Ziwei Liu",
+        "Chen Change Loy",
+        "Lewei Lu",
+        "Jiapeng Luo",
+        "Yuexiao Ma",
+        "Liang Pan",
+        "Xingang Pan",
+        "Oscar Qian",
+        "Ziyi Shang",
+        "Yuyao Shao",
+        "Dawei Su",
+        "Dacheng Tao",
+        "Qingyi Tao",
+        "Quan Wang",
+        "Ruisi Wang",
+        "Xiaogang Wang",
+        "Ziyi Wang",
+        "Beichen Wen",
+        "Donghao Wu",
+        "Jiaxu Wu",
+        "Silei Wu",
+        "Xiaoming Wu",
+        "Zhonghua Wu",
+        "Hongcan Xiao",
+        "Weiye Xu",
+        "Atsushi Yamashita",
+        "Lei Yang",
+        "Zhe Yang",
+        "Baiqiao Yin",
+        "Wanqi Yin",
+        "Hanfei Zhao",
+        "Tianbo Zhong",
+        "Long Zhuo",
+        "Jing Zuo"
+      ],
+      "abstract": "GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask not only how capable GPT-6-Astra is, but what its capabilities imply for the field. First, we probe the limits of standalone GPT-6-Astra. We conduct a large-scale evaluation across 12 representative benchmarks spanning tabletop manipulation, humanoids, mobile platforms, and dexterous hands. Under a unified protocol that allows in-context learning (ICL) from training-set demonstrations and substantially increases the number of execution steps, GPT-6-Astra achieves unprecedented performance (Fig. 1). Future research may focus on improving 1) the generality of ICL 2) cost and execution time, 3) physical-state verification, 4) recovery from irreversible failures, and 5) long-horizon preservation of progress. Second, we study the agentic harness for embodied control. We identify that close-loop coordination between a high-level \"System 2\" reasoner (i.e., GPT-6-Astra) and a low-level \"System 1\" controller (e.g., π0.5) is costly but effective. Third, we examine GPT-6-Astra on real-world deployment. Our experiments on 8 robot configurations reveal substantial gaps: 1) robot demonstrations required for ICL are expensive to collect, and 2) it is implausible to trade longer execution for higher success rates with physical constraints. Fourth, we envision the next generation of embodied benchmarks. We develop a prototype that 1) derives tasks from real-world needs, 2) provides no in-domain demonstrations, and 3) judges agents on a world clock that keeps running while they deliberate. Taken together, our results suggest that GPT-6-Astra has largely crossed the threshold of embodied competence, but not yet that of practical embodied intelligence.",
+      "category": "AI research",
+      "keywords": [
+        "Evaluation"
+      ],
+      "upvotes": 132,
+      "published_at": "2026-10-14T20:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2610.22471",
+      "arxiv_url": "https://arxiv.org/abs/2610.22471",
+      "pdf_url": "https://arxiv.org/pdf/2610.22471",
+      "discussion_url": "https://huggingface.co/papers/2610.22471",
+      "tldr_20_words": "",
+      "summary_25_words": "GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask not only how capable GPT-6-Astra is, but what its capabilities imply for the field. First, we probe the limits of standalone GPT-6-Astra. We conduct a large-scale evaluation across 12 representative benchmarks spanning tabletop manipulation, humanoids, mobile platforms, and dexterous hands. Under a unified protocol that allows in-context learning (ICL) from training-set demonstrations and substantially increases the number of execution steps, GPT-6-Astra achieves unprecedented performance (Fig. 1). Future research may focus on improving 1) the generality of ICL 2) cost and execution time, 3) physical-state verification, 4) recovery from irreversible failures, and 5) long-horizon preservation of progress. Second, we study the agentic harness for embodied control. We identify that close-loop coordination between a high-level \"System 2\" reasoner (i.e., GPT-6-Astra) and a low-level \"System 1\" controller (e.g., π0.5) is costly but effective. Third, we examine GPT-6-Astra on real-world deployment. Our experiments on 8 robot configurations reveal substantial gaps: 1) robot demonstrations required for ICL are expensive to collect, and 2) it is implausible to trade longer execution for higher success rates with physical constraints. Fourth, we envision the next generation of embodied benchmarks. We develop a prototype that 1) derives tasks from real-world needs, 2) provides no in-domain demonstrations, and 3) judges agents on a world clock that keeps running while they deliberate. Taken together, our results suggest that GPT-6-Astra has largely crossed the threshold of embodied competence, but not yet that of practical embodied intelligence.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Evaluation"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
         "change": 0,
         "per_day": 0.0
       }
@@ -517,23 +564,19 @@
       "count": 4
     },
     {
-      "tag": "Vision & multimodal",
+      "tag": "Evaluation",
       "count": 3
     },
     {
-      "tag": "Evaluation",
-      "count": 2
-    },
-    {
-      "tag": "Memory & long context",
-      "count": 2
+      "tag": "Vision & multimodal",
+      "count": 3
     },
     {
       "tag": "Reasoning",
       "count": 2
     },
     {
-      "tag": "Generative models",
+      "tag": "Memory & long context",
       "count": 1
     },
     {
@@ -543,29 +586,24 @@
   ],
   "observations": [
     {
-      "arxiv_id": "2609.33757",
-      "upvotes": 156,
-      "observed_at": "2026-11-22T19:40:20+00:00"
-    },
-    {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "observed_at": "2026-12-01T02:02:58+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "observed_at": "2026-12-01T02:02:58+00:00"
     },
     {
       "arxiv_id": "2412.20138",
-      "upvotes": 169,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "upvotes": 171,
+      "observed_at": "2026-12-01T02:02:58+00:00"
     },
     {
       "arxiv_id": "2605.03042",
-      "upvotes": 158,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "upvotes": 159,
+      "observed_at": "2026-12-01T02:02:58+00:00"
     },
     {
       "arxiv_id": "2508.19205",
@@ -574,13 +612,13 @@
     },
     {
       "arxiv_id": "2611.18397",
-      "upvotes": 171,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "upvotes": 173,
+      "observed_at": "2026-12-01T02:02:58+00:00"
     },
     {
       "arxiv_id": "2603.16790",
-      "upvotes": 171,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "upvotes": 172,
+      "observed_at": "2026-12-01T02:02:58+00:00"
     },
     {
       "arxiv_id": "2403.13372",
@@ -595,12 +633,12 @@
     {
       "arxiv_id": "2605.23904",
       "upvotes": 219,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "observed_at": "2026-12-01T02:02:58+00:00"
     },
     {
       "arxiv_id": "2610.22471",
       "upvotes": 132,
-      "observed_at": "2026-11-28T20:01:41+00:00"
+      "observed_at": "2026-12-01T02:02:58+00:00"
     }
   ]
 }
