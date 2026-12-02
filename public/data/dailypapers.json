@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-12-01T02:02:58+00:00",
+  "updated_at": "2026-12-02T10:53:16+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
     {
@@ -286,8 +286,53 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
+        "change": 0,
+        "per_day": 0.0
+      }
+    },
+    {
+      "id": "arxiv:2412.20138",
+      "arxiv_id": "2412.20138",
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "authors": [
+        "Yijia Xiao",
+        "Edward Sun",
+        "Di Luo",
+        "Wei Wang"
+      ],
+      "abstract": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
+      "category": "AI research",
+      "keywords": [
+        "Agents & tools"
+      ],
+      "upvotes": 173,
+      "published_at": "2024-12-28T07:54:06.000Z",
+      "hf_url": "https://huggingface.co/papers/2412.20138",
+      "arxiv_url": "https://arxiv.org/abs/2412.20138",
+      "pdf_url": "https://arxiv.org/pdf/2412.20138",
+      "discussion_url": "https://huggingface.co/papers/2412.20138",
+      "tldr_20_words": "",
+      "summary_25_words": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Agents & tools"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
         "change": 2,
-        "per_day": 1.6
+        "per_day": 1.5
       }
     },
     {
@@ -357,53 +402,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 1,
-        "per_day": 0.8
-      }
-    },
-    {
-      "id": "arxiv:2412.20138",
-      "arxiv_id": "2412.20138",
-      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-      "authors": [
-        "Yijia Xiao",
-        "Edward Sun",
-        "Di Luo",
-        "Wei Wang"
-      ],
-      "abstract": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
-      "category": "AI research",
-      "keywords": [
-        "Agents & tools"
-      ],
-      "upvotes": 171,
-      "published_at": "2024-12-28T07:54:06.000Z",
-      "hf_url": "https://huggingface.co/papers/2412.20138",
-      "arxiv_url": "https://arxiv.org/abs/2412.20138",
-      "pdf_url": "https://arxiv.org/pdf/2412.20138",
-      "discussion_url": "https://huggingface.co/papers/2412.20138",
-      "tldr_20_words": "",
-      "summary_25_words": "Significant progress has been made in automated problem-solving using\nsocieties of agents powered by large language models (LLMs). In finance,\nefforts have largely focused on single-agent systems handling specific tasks or\nmulti-agent frameworks independently gathering data. However, the multi-agent\nsystems' potential to replicate real-world trading firms' collaborative\ndynamics remains underexplored. TradingAgents proposes a novel stock trading\nframework inspired by trading firms, featuring LLM-powered agents in\nspecialized roles such as fundamental analysts, sentiment analysts, technical\nanalysts, and traders with varied risk profiles. The framework includes Bull\nand Bear researcher agents assessing market conditions, a risk management team\nmonitoring exposure, and traders synthesizing insights from debates and\nhistorical data to make informed decisions. By simulating a dynamic,\ncollaborative trading environment, this framework aims to improve trading\nperformance. Detailed architecture and extensive experiments reveal its\nsuperiority over baseline models, with notable improvements in cumulative\nreturns, Sharpe ratio, and maximum drawdown, highlighting the potential of\nmulti-agent LLM frameworks in financial trading. TradingAgents is available at\nhttps://github.com/TauricResearch/TradingAgents.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Agents & tools"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": 2,
-        "per_day": 1.6
+        "change": 0,
+        "per_day": 0.0
       }
     },
     {
@@ -422,7 +422,7 @@
         "Vision & multimodal",
         "Reasoning"
       ],
-      "upvotes": 159,
+      "upvotes": 161,
       "published_at": "2026-05-03T20:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2605.03042",
       "arxiv_url": "https://arxiv.org/abs/2605.03042",
@@ -450,8 +450,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 1,
-        "per_day": 0.8
+        "change": 2,
+        "per_day": 1.5
       }
     },
     {
@@ -527,7 +527,7 @@
       "keywords": [
         "Evaluation"
       ],
-      "upvotes": 132,
+      "upvotes": 133,
       "published_at": "2026-10-14T20:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2610.22471",
       "arxiv_url": "https://arxiv.org/abs/2610.22471",
@@ -553,8 +553,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": 1,
+        "per_day": 0.7
       }
     }
   ],
@@ -588,22 +588,22 @@
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "observed_at": "2026-12-02T10:53:16+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "observed_at": "2026-12-02T10:53:16+00:00"
     },
     {
       "arxiv_id": "2412.20138",
-      "upvotes": 171,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "upvotes": 173,
+      "observed_at": "2026-12-02T10:53:16+00:00"
     },
     {
       "arxiv_id": "2605.03042",
-      "upvotes": 159,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "upvotes": 161,
+      "observed_at": "2026-12-02T10:53:16+00:00"
     },
     {
       "arxiv_id": "2508.19205",
@@ -613,12 +613,12 @@
     {
       "arxiv_id": "2611.18397",
       "upvotes": 173,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "observed_at": "2026-12-02T10:53:16+00:00"
     },
     {
       "arxiv_id": "2603.16790",
       "upvotes": 172,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "observed_at": "2026-12-02T10:53:16+00:00"
     },
     {
       "arxiv_id": "2403.13372",
@@ -633,12 +633,12 @@
     {
       "arxiv_id": "2605.23904",
       "upvotes": 219,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "observed_at": "2026-12-02T10:53:16+00:00"
     },
     {
       "arxiv_id": "2610.22471",
-      "upvotes": 132,
-      "observed_at": "2026-12-01T02:02:58+00:00"
+      "upvotes": 133,
+      "observed_at": "2026-12-02T10:53:16+00:00"
     }
   ]
 }
