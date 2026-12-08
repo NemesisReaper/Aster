@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-12-08T01:59:39+00:00",
+  "updated_at": "2026-12-08T23:33:18+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
     {
@@ -60,6 +60,102 @@
       "upvote_velocity": {
         "change": 0,
         "per_day": 0.0
+      }
+    },
+    {
+      "id": "arxiv:2612.04362",
+      "arxiv_id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "authors": [
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su",
+        "Anqi Li",
+        "Haowen Sun",
+        "Kui Wu",
+        "Li Lin",
+        "Yiming Shi",
+        "Jinshan Ren",
+        "Fengrui Tian",
+        "Chenhao Li",
+        "Maximilian Schmitz",
+        "Zhiyang Dou",
+        "Zhen Wu",
+        "Zihan Wang",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Yuxin Chen",
+        "Thomas Tian",
+        "Boris Ivanovic",
+        "Yi Ru Wang",
+        "Kolento Hou",
+        "Yuxuan Kuang",
+        "Xiangtong Yao",
+        "Yi Xie",
+        "Jiahui Lei",
+        "Wentao Zhu",
+        "Yizhou Wang",
+        "Yueqi Duan",
+        "Mingsheng Long",
+        "Mingyu Ding",
+        "Alois Knoll",
+        "Jan Peters",
+        "Danica Kragic",
+        "Aude Billard",
+        "Robert Katzschmann",
+        "Dhruv Shah",
+        "Wojciech Matusik",
+        "Marco Pavone",
+        "Abhishek Gupta",
+        "Dieter Fox",
+        "Masayoshi Tomizuka",
+        "Ken Goldberg",
+        "Jitendra Malik",
+        "Zhaoshuo Li",
+        "C. Karen Liu",
+        "Jiajun Wu",
+        "Jianfei Yang",
+        "Shuran Song",
+        "Linxi \"Jim\" Fan",
+        "Ming-Yu Liu",
+        "Pieter Abbeel",
+        "Jialong Wu",
+        "Fangfu Liu",
+        "Jiangran Lyu"
+      ],
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "category": "AI research",
+      "keywords": [
+        "Evaluation"
+      ],
+      "upvotes": 210,
+      "published_at": "2026-12-01T19:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2612.04362",
+      "arxiv_url": "https://arxiv.org/abs/2612.04362",
+      "pdf_url": "https://arxiv.org/pdf/2612.04362",
+      "discussion_url": "https://huggingface.co/papers/2612.04362",
+      "tldr_20_words": "",
+      "summary_25_words": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Evaluation"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": -6,
+        "per_day": -2.8
       }
     },
     {
@@ -279,7 +375,7 @@
         "Vision & multimodal",
         "Reasoning"
       ],
-      "upvotes": 161,
+      "upvotes": 162,
       "published_at": "2026-05-03T20:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2605.03042",
       "arxiv_url": "https://arxiv.org/abs/2605.03042",
@@ -307,8 +403,87 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": 1,
+        "per_day": 1.1
+      }
+    },
+    {
+      "id": "arxiv:2612.05429",
+      "arxiv_id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "authors": [
+        "Jintao Zhang",
+        "Kai Jiang",
+        "Jintao Chen",
+        "Deyuan Liu",
+        "Yaole Wang",
+        "Xu Wang",
+        "Jungang Li",
+        "Zinan Guo",
+        "Qi Jia",
+        "Kunyan Dai",
+        "Xiaohang Wang",
+        "Yangshuai Liu",
+        "Haopeng Jin",
+        "Jingjiang Zhou",
+        "Zikun Dai",
+        "Zhanqiang Zhang",
+        "Huimei Wu",
+        "Shuyue Xiong",
+        "Baijun Song",
+        "Xuanyi Liu",
+        "Siyu Tao",
+        "Haoxu Wang",
+        "Ran Li",
+        "Dechuang Chen",
+        "Yuji Wang",
+        "Mang Ning",
+        "Chengyang Ye",
+        "Lei Zhao",
+        "Min Zhao",
+        "Hongzhou Zhu",
+        "Hengkai Tan",
+        "Zeyuan Wang",
+        "Chendong Xiang",
+        "Kaiwen Zheng",
+        "Zhijie Deng",
+        "Fan Bao",
+        "Jianfei Chen",
+        "Jun Zhu"
+      ],
+      "abstract": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+      "category": "AI research",
+      "keywords": [
+        "Vision & multimodal"
+      ],
+      "upvotes": 159,
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2612.05429",
+      "arxiv_url": "https://arxiv.org/abs/2612.05429",
+      "pdf_url": "https://arxiv.org/pdf/2612.05429",
+      "discussion_url": "https://huggingface.co/papers/2612.05429",
+      "tldr_20_words": "",
+      "summary_25_words": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (https://huggingface.co/GensPI/Vidu-S3) and the code on GitHub (https://github.com/shengshu-ai/Vidu-S3).",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Vision & multimodal"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": null,
+        "per_day": null
       }
     },
     {
@@ -358,212 +533,23 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": null,
-        "per_day": null
-      }
-    },
-    {
-      "id": "arxiv:2610.22471",
-      "arxiv_id": "2610.22471",
-      "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
-      "authors": [
-        "SenseNova",
-        "Joint Research Team",
-        "Zhongang Cai",
-        "Ziang Cao",
-        "Tailai Chen",
-        "Han Chong Chua",
-        "Linjun Dai",
-        "Hanming Deng",
-        "Hokin Deng",
-        "Haiwen Diao",
-        "Chenjing Ding",
-        "Weichen Fan",
-        "Xiao Fu",
-        "Zerui Gong",
-        "Chenyang Gu",
-        "Zexin He",
-        "Zhi Hou",
-        "Bo Li",
-        "Qinyue Li",
-        "Quanzhou Li",
-        "Xiaowan Li",
-        "Zhichao Liao",
-        "Dahua Lin",
-        "Zilong Lin",
-        "Bo Liu",
-        "Chunxiao Liu",
-        "Pengfei Liu",
-        "Tianqi Liu",
-        "Ziwei Liu",
-        "Chen Change Loy",
-        "Lewei Lu",
-        "Jiapeng Luo",
-        "Yuexiao Ma",
-        "Liang Pan",
-        "Xingang Pan",
-        "Oscar Qian",
-        "Ziyi Shang",
-        "Yuyao Shao",
-        "Dawei Su",
-        "Dacheng Tao",
-        "Qingyi Tao",
-        "Quan Wang",
-        "Ruisi Wang",
-        "Xiaogang Wang",
-        "Ziyi Wang",
-        "Beichen Wen",
-        "Donghao Wu",
-        "Jiaxu Wu",
-        "Silei Wu",
-        "Xiaoming Wu",
-        "Zhonghua Wu",
-        "Hongcan Xiao",
-        "Weiye Xu",
-        "Atsushi Yamashita",
-        "Lei Yang",
-        "Zhe Yang",
-        "Baiqiao Yin",
-        "Wanqi Yin",
-        "Hanfei Zhao",
-        "Tianbo Zhong",
-        "Long Zhuo",
-        "Jing Zuo"
-      ],
-      "abstract": "GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask not only how capable GPT-6-Astra is, but what its capabilities imply for the field. First, we probe the limits of standalone GPT-6-Astra. We conduct a large-scale evaluation across 12 representative benchmarks spanning tabletop manipulation, humanoids, mobile platforms, and dexterous hands. Under a unified protocol that allows in-context learning (ICL) from training-set demonstrations and substantially increases the number of execution steps, GPT-6-Astra achieves unprecedented performance (Fig. 1). Future research may focus on improving 1) the generality of ICL 2) cost and execution time, 3) physical-state verification, 4) recovery from irreversible failures, and 5) long-horizon preservation of progress. Second, we study the agentic harness for embodied control. We identify that close-loop coordination between a high-level \"System 2\" reasoner (i.e., GPT-6-Astra) and a low-level \"System 1\" controller (e.g., π0.5) is costly but effective. Third, we examine GPT-6-Astra on real-world deployment. Our experiments on 8 robot configurations reveal substantial gaps: 1) robot demonstrations required for ICL are expensive to collect, and 2) it is implausible to trade longer execution for higher success rates with physical constraints. Fourth, we envision the next generation of embodied benchmarks. We develop a prototype that 1) derives tasks from real-world needs, 2) provides no in-domain demonstrations, and 3) judges agents on a world clock that keeps running while they deliberate. Taken together, our results suggest that GPT-6-Astra has largely crossed the threshold of embodied competence, but not yet that of practical embodied intelligence.",
-      "category": "AI research",
-      "keywords": [
-        "Evaluation"
-      ],
-      "upvotes": 133,
-      "published_at": "2026-10-14T20:00:00.000Z",
-      "hf_url": "https://huggingface.co/papers/2610.22471",
-      "arxiv_url": "https://arxiv.org/abs/2610.22471",
-      "pdf_url": "https://arxiv.org/pdf/2610.22471",
-      "discussion_url": "https://huggingface.co/papers/2610.22471",
-      "tldr_20_words": "",
-      "summary_25_words": "GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask not only how capable GPT-6-Astra is, but what its capabilities imply for the field. First, we probe the limits of standalone GPT-6-Astra. We conduct a large-scale evaluation across 12 representative benchmarks spanning tabletop manipulation, humanoids, mobile platforms, and dexterous hands. Under a unified protocol that allows in-context learning (ICL) from training-set demonstrations and substantially increases the number of execution steps, GPT-6-Astra achieves unprecedented performance (Fig. 1). Future research may focus on improving 1) the generality of ICL 2) cost and execution time, 3) physical-state verification, 4) recovery from irreversible failures, and 5) long-horizon preservation of progress. Second, we study the agentic harness for embodied control. We identify that close-loop coordination between a high-level \"System 2\" reasoner (i.e., GPT-6-Astra) and a low-level \"System 1\" controller (e.g., π0.5) is costly but effective. Third, we examine GPT-6-Astra on real-world deployment. Our experiments on 8 robot configurations reveal substantial gaps: 1) robot demonstrations required for ICL are expensive to collect, and 2) it is implausible to trade longer execution for higher success rates with physical constraints. Fourth, we envision the next generation of embodied benchmarks. We develop a prototype that 1) derives tasks from real-world needs, 2) provides no in-domain demonstrations, and 3) judges agents on a world clock that keeps running while they deliberate. Taken together, our results suggest that GPT-6-Astra has largely crossed the threshold of embodied competence, but not yet that of practical embodied intelligence.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Evaluation"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
         "change": 0,
         "per_day": 0.0
-      }
-    },
-    {
-      "id": "arxiv:2601.18491",
-      "arxiv_id": "2601.18491",
-      "title": "AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security",
-      "authors": [
-        "Dongrui Liu",
-        "Qihan Ren",
-        "Chen Qian",
-        "Shuai Shao",
-        "Yuejin Xie",
-        "Yu Li",
-        "Zhonghao Yang",
-        "Haoyu Luo",
-        "Peng Wang",
-        "Qingyu Liu",
-        "Binxin Hu",
-        "Ling Tang",
-        "Jilin Mei",
-        "Dadi Guo",
-        "Leitao Yuan",
-        "Junyao Yang",
-        "Guanxu Chen",
-        "Qihao Lin",
-        "Yi Yu",
-        "Bo Zhang",
-        "Jiaxuan Guo",
-        "Jie Zhang",
-        "Wenqi Shao",
-        "Huiqi Deng",
-        "Zhiheng Xi",
-        "Wenjie Wang",
-        "Wenxuan Wang",
-        "Wen Shen",
-        "Zhikai Chen",
-        "Haoyu Xie",
-        "Jialing Tao",
-        "Juntao Dai",
-        "Jiaming Ji",
-        "Zhongjie Ba",
-        "Linfeng Zhang",
-        "Yong Liu",
-        "Quanshi Zhang",
-        "Lei Zhu",
-        "Zhihua Wei",
-        "Hui Xue",
-        "Chaochao Lu",
-        "Jing Shao",
-        "Xia Hu"
-      ],
-      "abstract": "The rise of AI agents introduces complex safety and security challenges arising from autonomous tool use and environmental interactions. Current guardrail models lack agentic risk awareness and transparency in risk diagnosis. To introduce an agentic guardrail that covers complex and numerous risky behaviors, we first propose a unified three-dimensional taxonomy that orthogonally categorizes agentic risks by their source (where), failure mode (how), and consequence (what). Guided by this structured and hierarchical taxonomy, we introduce a new fine-grained agentic safety benchmark (ATBench) and a Diagnostic Guardrail framework for agent safety and security (AgentDoG). AgentDoG provides fine-grained and contextual monitoring across agent trajectories. More Crucially, AgentDoG can diagnose the root causes of unsafe actions and seemingly safe but unreasonable actions, offering provenance and transparency beyond binary labels to facilitate effective agent alignment. AgentDoG variants are available in three sizes (4B, 7B, and 8B parameters) across Qwen and Llama model families. Extensive experimental results demonstrate that AgentDoG achieves state-of-the-art performance in agentic safety moderation in diverse and complex interactive scenarios. All models and datasets are openly released.",
-      "category": "AI research",
-      "keywords": [
-        "Agents & tools",
-        "Evaluation"
-      ],
-      "upvotes": 125,
-      "published_at": "2026-01-26T08:45:41.000Z",
-      "hf_url": "https://huggingface.co/papers/2601.18491",
-      "arxiv_url": "https://arxiv.org/abs/2601.18491",
-      "pdf_url": "https://arxiv.org/pdf/2601.18491",
-      "discussion_url": "https://huggingface.co/papers/2601.18491",
-      "tldr_20_words": "",
-      "summary_25_words": "The rise of AI agents introduces complex safety and security challenges arising from autonomous tool use and environmental interactions. Current guardrail models lack agentic risk awareness and transparency in risk diagnosis. To introduce an agentic guardrail that covers complex and numerous risky behaviors, we first propose a unified three-dimensional taxonomy that orthogonally categorizes agentic risks by their source (where), failure mode (how), and consequence (what). Guided by this structured and hierarchical taxonomy, we introduce a new fine-grained agentic safety benchmark (ATBench) and a Diagnostic Guardrail framework for agent safety and security (AgentDoG). AgentDoG provides fine-grained and contextual monitoring across agent trajectories. More Crucially, AgentDoG can diagnose the root causes of unsafe actions and seemingly safe but unreasonable actions, offering provenance and transparency beyond binary labels to facilitate effective agent alignment. AgentDoG variants are available in three sizes (4B, 7B, and 8B parameters) across Qwen and Llama model families. Extensive experimental results demonstrate that AgentDoG achieves state-of-the-art performance in agentic safety moderation in diverse and complex interactive scenarios. All models and datasets are openly released.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Agents & tools",
-        "Evaluation"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": null,
-        "per_day": null
       }
     }
   ],
   "trending_topics": [
     {
-      "tag": "Agents & tools",
+      "tag": "Vision & multimodal",
       "count": 4
     },
     {
-      "tag": "Evaluation",
+      "tag": "Agents & tools",
       "count": 3
     },
     {
-      "tag": "Vision & multimodal",
-      "count": 3
+      "tag": "Evaluation",
+      "count": 2
     },
     {
       "tag": "Efficiency",
@@ -578,22 +564,22 @@
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-12-08T01:59:39+00:00"
+      "observed_at": "2026-12-08T23:33:18+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-12-08T01:59:39+00:00"
+      "observed_at": "2026-12-08T23:33:18+00:00"
     },
     {
       "arxiv_id": "2412.20138",
       "upvotes": 177,
-      "observed_at": "2026-12-08T01:59:39+00:00"
+      "observed_at": "2026-12-08T23:33:18+00:00"
     },
     {
       "arxiv_id": "2605.03042",
-      "upvotes": 161,
-      "observed_at": "2026-12-08T01:59:39+00:00"
+      "upvotes": 162,
+      "observed_at": "2026-12-08T23:33:18+00:00"
     },
     {
       "arxiv_id": "2611.18397",
@@ -608,7 +594,7 @@
     {
       "arxiv_id": "2605.23904",
       "upvotes": 219,
-      "observed_at": "2026-12-08T01:59:39+00:00"
+      "observed_at": "2026-12-08T23:33:18+00:00"
     },
     {
       "arxiv_id": "2610.22471",
@@ -622,8 +608,8 @@
     },
     {
       "arxiv_id": "2612.04362",
-      "upvotes": 216,
-      "observed_at": "2026-12-06T20:30:58+00:00"
+      "upvotes": 210,
+      "observed_at": "2026-12-08T23:33:18+00:00"
     },
     {
       "arxiv_id": "2612.02442",
@@ -633,12 +619,17 @@
     {
       "arxiv_id": "2612.03907",
       "upvotes": 134,
-      "observed_at": "2026-12-08T01:59:39+00:00"
+      "observed_at": "2026-12-08T23:33:18+00:00"
     },
     {
       "arxiv_id": "2601.18491",
       "upvotes": 125,
       "observed_at": "2026-12-08T01:59:39+00:00"
+    },
+    {
+      "arxiv_id": "2612.05429",
+      "upvotes": 159,
+      "observed_at": "2026-12-08T23:33:18+00:00"
     }
   ]
 }
