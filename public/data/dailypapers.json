@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-12-06T20:30:58+00:00",
+  "updated_at": "2026-12-08T01:59:39+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
     {
@@ -60,155 +60,6 @@
       "upvote_velocity": {
         "change": 0,
         "per_day": 0.0
-      }
-    },
-    {
-      "id": "arxiv:2612.04362",
-      "arxiv_id": "2612.04362",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "authors": [
-        "Chengyang Li",
-        "Bai Xu",
-        "Chi Su",
-        "Anqi Li",
-        "Haowen Sun",
-        "Kui Wu",
-        "Li Lin",
-        "Yiming Shi",
-        "Jinshan Ren",
-        "Fengrui Tian",
-        "Chenhao Li",
-        "Maximilian Schmitz",
-        "Zhiyang Dou",
-        "Zhen Wu",
-        "Zihan Wang",
-        "Shuangyu Xie",
-        "Kaiyuan Chen",
-        "Yuxin Chen",
-        "Thomas Tian",
-        "Boris Ivanovic",
-        "Yi Ru Wang",
-        "Kolento Hou",
-        "Yuxuan Kuang",
-        "Xiangtong Yao",
-        "Yi Xie",
-        "Jiahui Lei",
-        "Wentao Zhu",
-        "Yizhou Wang",
-        "Yueqi Duan",
-        "Mingsheng Long",
-        "Mingyu Ding",
-        "Alois Knoll",
-        "Jan Peters",
-        "Danica Kragic",
-        "Aude Billard",
-        "Robert Katzschmann",
-        "Dhruv Shah",
-        "Wojciech Matusik",
-        "Marco Pavone",
-        "Abhishek Gupta",
-        "Dieter Fox",
-        "Masayoshi Tomizuka",
-        "Ken Goldberg",
-        "Jitendra Malik",
-        "Zhaoshuo Li",
-        "C. Karen Liu",
-        "Jiajun Wu",
-        "Jianfei Yang",
-        "Shuran Song",
-        "Linxi \"Jim\" Fan",
-        "Ming-Yu Liu",
-        "Pieter Abbeel",
-        "Jialong Wu",
-        "Fangfu Liu",
-        "Jiangran Lyu"
-      ],
-      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-      "category": "AI research",
-      "keywords": [
-        "Evaluation"
-      ],
-      "upvotes": 216,
-      "published_at": "2026-12-01T19:00:00.000Z",
-      "hf_url": "https://huggingface.co/papers/2612.04362",
-      "arxiv_url": "https://arxiv.org/abs/2612.04362",
-      "pdf_url": "https://arxiv.org/pdf/2612.04362",
-      "discussion_url": "https://huggingface.co/papers/2612.04362",
-      "tldr_20_words": "",
-      "summary_25_words": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Evaluation"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": 1,
-        "per_day": 1.0
-      }
-    },
-    {
-      "id": "arxiv:2612.02442",
-      "arxiv_id": "2612.02442",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "authors": [
-        "Zezi Zeng",
-        "Yuke Zhao",
-        "Muzhao Tian",
-        "Yifan Yang",
-        "Qi Dai",
-        "Bei Liu",
-        "Kai Qiu",
-        "Bohan Zhuang",
-        "Jihua Zhu",
-        "Chong Luo"
-      ],
-      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
-      "category": "AI research",
-      "keywords": [
-        "Agents & tools",
-        "Memory & long context"
-      ],
-      "upvotes": 185,
-      "published_at": "2026-11-30T19:00:00.000Z",
-      "hf_url": "https://huggingface.co/papers/2612.02442",
-      "arxiv_url": "https://arxiv.org/abs/2612.02442",
-      "pdf_url": "https://arxiv.org/pdf/2612.02442",
-      "discussion_url": "https://huggingface.co/papers/2612.02442",
-      "tldr_20_words": "",
-      "summary_25_words": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Agents & tools",
-        "Memory & long context"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": 3,
-        "per_day": 3.0
       }
     },
     {
@@ -408,8 +259,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 2,
-        "per_day": 2.0
+        "change": 0,
+        "per_day": 0.0
       }
     },
     {
@@ -458,6 +309,57 @@
       "upvote_velocity": {
         "change": 0,
         "per_day": 0.0
+      }
+    },
+    {
+      "id": "arxiv:2612.03907",
+      "arxiv_id": "2612.03907",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "authors": [
+        "Wenjun Feng",
+        "Yifei Shen",
+        "Hao Liu",
+        "Jinbo Sun",
+        "Haoxiang Guan",
+        "Guang Liang",
+        "Xiaoqian Cheng",
+        "Zhouchen Lin",
+        "Bin Shao",
+        "Jiyan He"
+      ],
+      "abstract": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.",
+      "category": "AI research",
+      "keywords": [
+        "Efficiency"
+      ],
+      "upvotes": 134,
+      "published_at": "2026-12-01T19:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2612.03907",
+      "arxiv_url": "https://arxiv.org/abs/2612.03907",
+      "pdf_url": "https://arxiv.org/pdf/2612.03907",
+      "discussion_url": "https://huggingface.co/papers/2612.03907",
+      "tldr_20_words": "",
+      "summary_25_words": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Efficiency"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": null,
+        "per_day": null
       }
     },
     {
@@ -562,6 +464,92 @@
         "change": 0,
         "per_day": 0.0
       }
+    },
+    {
+      "id": "arxiv:2601.18491",
+      "arxiv_id": "2601.18491",
+      "title": "AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security",
+      "authors": [
+        "Dongrui Liu",
+        "Qihan Ren",
+        "Chen Qian",
+        "Shuai Shao",
+        "Yuejin Xie",
+        "Yu Li",
+        "Zhonghao Yang",
+        "Haoyu Luo",
+        "Peng Wang",
+        "Qingyu Liu",
+        "Binxin Hu",
+        "Ling Tang",
+        "Jilin Mei",
+        "Dadi Guo",
+        "Leitao Yuan",
+        "Junyao Yang",
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Yi Yu",
+        "Bo Zhang",
+        "Jiaxuan Guo",
+        "Jie Zhang",
+        "Wenqi Shao",
+        "Huiqi Deng",
+        "Zhiheng Xi",
+        "Wenjie Wang",
+        "Wenxuan Wang",
+        "Wen Shen",
+        "Zhikai Chen",
+        "Haoyu Xie",
+        "Jialing Tao",
+        "Juntao Dai",
+        "Jiaming Ji",
+        "Zhongjie Ba",
+        "Linfeng Zhang",
+        "Yong Liu",
+        "Quanshi Zhang",
+        "Lei Zhu",
+        "Zhihua Wei",
+        "Hui Xue",
+        "Chaochao Lu",
+        "Jing Shao",
+        "Xia Hu"
+      ],
+      "abstract": "The rise of AI agents introduces complex safety and security challenges arising from autonomous tool use and environmental interactions. Current guardrail models lack agentic risk awareness and transparency in risk diagnosis. To introduce an agentic guardrail that covers complex and numerous risky behaviors, we first propose a unified three-dimensional taxonomy that orthogonally categorizes agentic risks by their source (where), failure mode (how), and consequence (what). Guided by this structured and hierarchical taxonomy, we introduce a new fine-grained agentic safety benchmark (ATBench) and a Diagnostic Guardrail framework for agent safety and security (AgentDoG). AgentDoG provides fine-grained and contextual monitoring across agent trajectories. More Crucially, AgentDoG can diagnose the root causes of unsafe actions and seemingly safe but unreasonable actions, offering provenance and transparency beyond binary labels to facilitate effective agent alignment. AgentDoG variants are available in three sizes (4B, 7B, and 8B parameters) across Qwen and Llama model families. Extensive experimental results demonstrate that AgentDoG achieves state-of-the-art performance in agentic safety moderation in diverse and complex interactive scenarios. All models and datasets are openly released.",
+      "category": "AI research",
+      "keywords": [
+        "Agents & tools",
+        "Evaluation"
+      ],
+      "upvotes": 125,
+      "published_at": "2026-01-26T08:45:41.000Z",
+      "hf_url": "https://huggingface.co/papers/2601.18491",
+      "arxiv_url": "https://arxiv.org/abs/2601.18491",
+      "pdf_url": "https://arxiv.org/pdf/2601.18491",
+      "discussion_url": "https://huggingface.co/papers/2601.18491",
+      "tldr_20_words": "",
+      "summary_25_words": "The rise of AI agents introduces complex safety and security challenges arising from autonomous tool use and environmental interactions. Current guardrail models lack agentic risk awareness and transparency in risk diagnosis. To introduce an agentic guardrail that covers complex and numerous risky behaviors, we first propose a unified three-dimensional taxonomy that orthogonally categorizes agentic risks by their source (where), failure mode (how), and consequence (what). Guided by this structured and hierarchical taxonomy, we introduce a new fine-grained agentic safety benchmark (ATBench) and a Diagnostic Guardrail framework for agent safety and security (AgentDoG). AgentDoG provides fine-grained and contextual monitoring across agent trajectories. More Crucially, AgentDoG can diagnose the root causes of unsafe actions and seemingly safe but unreasonable actions, offering provenance and transparency beyond binary labels to facilitate effective agent alignment. AgentDoG variants are available in three sizes (4B, 7B, and 8B parameters) across Qwen and Llama model families. Extensive experimental results demonstrate that AgentDoG achieves state-of-the-art performance in agentic safety moderation in diverse and complex interactive scenarios. All models and datasets are openly released.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Agents & tools",
+        "Evaluation"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": null,
+        "per_day": null
+      }
     }
   ],
   "trending_topics": [
@@ -578,7 +566,7 @@
       "count": 3
     },
     {
-      "tag": "Memory & long context",
+      "tag": "Efficiency",
       "count": 1
     },
     {
@@ -590,27 +578,22 @@
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-12-06T20:30:58+00:00"
+      "observed_at": "2026-12-08T01:59:39+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-12-06T20:30:58+00:00"
+      "observed_at": "2026-12-08T01:59:39+00:00"
     },
     {
       "arxiv_id": "2412.20138",
       "upvotes": 177,
-      "observed_at": "2026-12-06T20:30:58+00:00"
+      "observed_at": "2026-12-08T01:59:39+00:00"
     },
     {
       "arxiv_id": "2605.03042",
       "upvotes": 161,
-      "observed_at": "2026-12-06T20:30:58+00:00"
-    },
-    {
-      "arxiv_id": "2508.19205",
-      "upvotes": 188,
-      "observed_at": "2026-11-29T20:30:37+00:00"
+      "observed_at": "2026-12-08T01:59:39+00:00"
     },
     {
       "arxiv_id": "2611.18397",
@@ -625,12 +608,12 @@
     {
       "arxiv_id": "2605.23904",
       "upvotes": 219,
-      "observed_at": "2026-12-06T20:30:58+00:00"
+      "observed_at": "2026-12-08T01:59:39+00:00"
     },
     {
       "arxiv_id": "2610.22471",
       "upvotes": 133,
-      "observed_at": "2026-12-06T20:30:58+00:00"
+      "observed_at": "2026-12-08T01:59:39+00:00"
     },
     {
       "arxiv_id": "2612.02428",
@@ -646,6 +629,16 @@
       "arxiv_id": "2612.02442",
       "upvotes": 185,
       "observed_at": "2026-12-06T20:30:58+00:00"
+    },
+    {
+      "arxiv_id": "2612.03907",
+      "upvotes": 134,
+      "observed_at": "2026-12-08T01:59:39+00:00"
+    },
+    {
+      "arxiv_id": "2601.18491",
+      "upvotes": 125,
+      "observed_at": "2026-12-08T01:59:39+00:00"
     }
   ]
 }
