@@ -1,9 +1,59 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-12-11T05:52:02+00:00",
+  "updated_at": "2026-12-12T05:53:07+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
+    {
+      "id": "arxiv:2601.23265",
+      "arxiv_id": "2601.23265",
+      "title": "PaperBanana: Automating Academic Illustration for AI Scientists",
+      "authors": [
+        "Dawei Zhu",
+        "Rui Meng",
+        "Yale Song",
+        "Xiyu Wei",
+        "Sujian Li",
+        "Tomas Pfister",
+        "Jinsung Yoon"
+      ],
+      "abstract": "Despite rapid advances in autonomous AI scientists powered by language models, generating publication-ready illustrations remains a labor-intensive bottleneck in the research workflow. To lift this burden, we introduce PaperBanana, an agentic framework for automated generation of publication-ready academic illustrations. Powered by state-of-the-art VLMs and image generation models, PaperBanana orchestrates specialized agents to retrieve references, plan content and style, render images, and iteratively refine via self-critique. To rigorously evaluate our framework, we introduce PaperBananaBench, comprising 292 test cases for methodology diagrams curated from NeurIPS 2025 publications, covering diverse research domains and illustration styles. Comprehensive experiments demonstrate that PaperBanana consistently outperforms leading baselines in faithfulness, conciseness, readability, and aesthetics. We further show that our method effectively extends to the generation of high-quality statistical plots. Collectively, PaperBanana paves the way for the automated generation of publication-ready illustrations.",
+      "category": "AI research",
+      "keywords": [
+        "Vision & multimodal",
+        "Generative models"
+      ],
+      "upvotes": 230,
+      "published_at": "2026-01-30T13:33:37.000Z",
+      "hf_url": "https://huggingface.co/papers/2601.23265",
+      "arxiv_url": "https://arxiv.org/abs/2601.23265",
+      "pdf_url": "https://arxiv.org/pdf/2601.23265",
+      "discussion_url": "https://huggingface.co/papers/2601.23265",
+      "tldr_20_words": "",
+      "summary_25_words": "Despite rapid advances in autonomous AI scientists powered by language models, generating publication-ready illustrations remains a labor-intensive bottleneck in the research workflow. To lift this burden, we introduce PaperBanana, an agentic framework for automated generation of publication-ready academic illustrations. Powered by state-of-the-art VLMs and image generation models, PaperBanana orchestrates specialized agents to retrieve references, plan content and style, render images, and iteratively refine via self-critique. To rigorously evaluate our framework, we introduce PaperBananaBench, comprising 292 test cases for methodology diagrams curated from NeurIPS 2025 publications, covering diverse research domains and illustration styles. Comprehensive experiments demonstrate that PaperBanana consistently outperforms leading baselines in faithfulness, conciseness, readability, and aesthetics. We further show that our method effectively extends to the generation of high-quality statistical plots. Collectively, PaperBanana paves the way for the automated generation of publication-ready illustrations.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Vision & multimodal",
+        "Generative models"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": null,
+        "per_day": null
+      }
+    },
     {
       "id": "arxiv:2605.23904",
       "arxiv_id": "2605.23904",
@@ -111,7 +161,7 @@
       "keywords": [
         "Vision & multimodal"
       ],
-      "upvotes": 195,
+      "upvotes": 194,
       "published_at": "2026-12-02T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
@@ -137,8 +187,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": -22,
-        "per_day": -19.7
+        "change": -1,
+        "per_day": -1.0
       }
     },
     {
@@ -343,61 +393,6 @@
       }
     },
     {
-      "id": "arxiv:2506.01844",
-      "arxiv_id": "2506.01844",
-      "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient\n  Robotics",
-      "authors": [
-        "Mustafa Shukor",
-        "Dana Aubakirova",
-        "Francesco Capuano",
-        "Pepijn Kooijmans",
-        "Steven Palma",
-        "Adil Zouitine",
-        "Michel Aractingi",
-        "Caroline Pascal",
-        "Martino Russi",
-        "Andres Marafioti",
-        "Simon Alibert",
-        "Matthieu Cord",
-        "Thomas Wolf",
-        "Remi Cadene"
-      ],
-      "abstract": "Vision-language models (VLMs) pretrained on large-scale multimodal datasets\nencode rich visual and linguistic knowledge, making them a strong foundation\nfor robotics. Rather than training robotic policies from scratch, recent\napproaches adapt VLMs into vision-language-action (VLA) models that enable\nnatural language-driven perception and control. However, existing VLAs are\ntypically massive--often with billions of parameters--leading to high training\ncosts and limited real-world deployability. Moreover, they rely on academic and\nindustrial datasets, overlooking the growing availability of\ncommunity-collected data from affordable robotic platforms. In this work, we\npresent SmolVLA, a small, efficient, and community-driven VLA that drastically\nreduces both training and inference costs, while retaining competitive\nperformance. SmolVLA is designed to be trained on a single GPU and deployed on\nconsumer-grade GPUs or even CPUs. To further improve responsiveness, we\nintroduce an asynchronous inference stack decoupling perception and action\nprediction from action execution, allowing higher control rates with chunked\naction generation. Despite its compact size, SmolVLA achieves performance\ncomparable to VLAs that are 10x larger. We evaluate SmolVLA on a range of both\nsimulated as well as real-world robotic benchmarks and release all code,\npretrained models, and training data.",
-      "category": "AI research",
-      "keywords": [
-        "Vision & multimodal"
-      ],
-      "upvotes": 173,
-      "published_at": "2025-06-02T12:30:19.000Z",
-      "hf_url": "https://huggingface.co/papers/2506.01844",
-      "arxiv_url": "https://arxiv.org/abs/2506.01844",
-      "pdf_url": "https://arxiv.org/pdf/2506.01844",
-      "discussion_url": "https://huggingface.co/papers/2506.01844",
-      "tldr_20_words": "",
-      "summary_25_words": "Vision-language models (VLMs) pretrained on large-scale multimodal datasets\nencode rich visual and linguistic knowledge, making them a strong foundation\nfor robotics. Rather than training robotic policies from scratch, recent\napproaches adapt VLMs into vision-language-action (VLA) models that enable\nnatural language-driven perception and control. However, existing VLAs are\ntypically massive--often with billions of parameters--leading to high training\ncosts and limited real-world deployability. Moreover, they rely on academic and\nindustrial datasets, overlooking the growing availability of\ncommunity-collected data from affordable robotic platforms. In this work, we\npresent SmolVLA, a small, efficient, and community-driven VLA that drastically\nreduces both training and inference costs, while retaining competitive\nperformance. SmolVLA is designed to be trained on a single GPU and deployed on\nconsumer-grade GPUs or even CPUs. To further improve responsiveness, we\nintroduce an asynchronous inference stack decoupling perception and action\nprediction from action execution, allowing higher control rates with chunked\naction generation. Despite its compact size, SmolVLA achieves performance\ncomparable to VLAs that are 10x larger. We evaluate SmolVLA on a range of both\nsimulated as well as real-world robotic benchmarks and release all code,\npretrained models, and training data.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Vision & multimodal"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": null,
-        "per_day": null
-      }
-    },
-    {
       "id": "arxiv:2605.03042",
       "arxiv_id": "2605.03042",
       "title": "ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration",
@@ -446,43 +441,63 @@
       }
     },
     {
-      "id": "arxiv:2612.11222",
-      "arxiv_id": "2612.11222",
-      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "id": "arxiv:2612.17181",
+      "arxiv_id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
       "authors": [
-        "Hyunwook Choi",
-        "Jungho Lee",
-        "Hyunsung Kim",
-        "Dahyun Chung",
-        "Geon Yeong Park",
-        "Seungryong Kim",
-        "Jin-Hwa Kim",
-        "Dongyoon Han",
-        "Sangdoo Yun"
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao",
+        "Jiakui Hu",
+        "Heyuan Li",
+        "Xiangchen Yin",
+        "Meng Luo",
+        "Runyi Yang",
+        "Liaoyuan Fan",
+        "Yapeng Mi",
+        "Song Wang",
+        "Yanjun Zhao",
+        "Yuanhao Su",
+        "Xiao Cui",
+        "Jie Huang",
+        "Zhe Cao",
+        "Dubing Chen",
+        "Sibo Wang",
+        "Shuangkang Fang",
+        "Guanting Dong",
+        "Guanyu Jiang",
+        "Rui Huang",
+        "Yiwu Zhong",
+        "Xiaoguang Han",
+        "Chenfanfu Jiang",
+        "Houqiang Li",
+        "Ping Luo",
+        "Marc Pollefeys",
+        "Luc Van Gool"
       ],
-      "abstract": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.",
+      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
       "category": "AI research",
       "keywords": [
-        "Agents & tools",
-        "Vision & multimodal",
-        "Generative models"
+        "Evaluation",
+        "RL & feedback",
+        "Vision & multimodal"
       ],
-      "upvotes": 117,
-      "published_at": "2026-12-06T19:00:00.000Z",
-      "hf_url": "https://huggingface.co/papers/2612.11222",
-      "arxiv_url": "https://arxiv.org/abs/2612.11222",
-      "pdf_url": "https://arxiv.org/pdf/2612.11222",
-      "discussion_url": "https://huggingface.co/papers/2612.11222",
+      "upvotes": 122,
+      "published_at": "2026-12-09T19:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2612.17181",
+      "arxiv_url": "https://arxiv.org/abs/2612.17181",
+      "pdf_url": "https://arxiv.org/pdf/2612.17181",
+      "discussion_url": "https://huggingface.co/papers/2612.17181",
       "tldr_20_words": "",
-      "summary_25_words": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.",
+      "summary_25_words": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
       "breakthrough": "",
       "example_architecture": "Not specified in the abstract.",
       "training_strategy": "Not specified in the abstract.",
       "dataset_curation": "Not specified in the abstract.",
       "tags": [
-        "Agents & tools",
-        "Vision & multimodal",
-        "Generative models"
+        "Evaluation",
+        "RL & feedback",
+        "Vision & multimodal"
       ],
       "reasoning": "Not specified in the abstract.",
       "state_space_fusion": "Not specified in the abstract.",
@@ -495,8 +510,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 1,
-        "per_day": 0.9
+        "change": null,
+        "per_day": null
       }
     }
   ],
@@ -507,11 +522,11 @@
     },
     {
       "tag": "Agents & tools",
-      "count": 4
+      "count": 3
     },
     {
       "tag": "Evaluation",
-      "count": 1
+      "count": 2
     },
     {
       "tag": "Generative models",
@@ -520,28 +535,32 @@
     {
       "tag": "Reasoning",
       "count": 1
+    },
+    {
+      "tag": "RL & feedback",
+      "count": 1
     }
   ],
   "observations": [
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-12-11T05:52:02+00:00"
+      "observed_at": "2026-12-12T05:53:07+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-12-11T05:52:02+00:00"
+      "observed_at": "2026-12-12T05:53:07+00:00"
     },
     {
       "arxiv_id": "2412.20138",
       "upvotes": 177,
-      "observed_at": "2026-12-11T05:52:02+00:00"
+      "observed_at": "2026-12-12T05:53:07+00:00"
     },
     {
       "arxiv_id": "2605.03042",
       "upvotes": 162,
-      "observed_at": "2026-12-11T05:52:02+00:00"
+      "observed_at": "2026-12-12T05:53:07+00:00"
     },
     {
       "arxiv_id": "2603.16790",
@@ -551,17 +570,12 @@
     {
       "arxiv_id": "2605.23904",
       "upvotes": 219,
-      "observed_at": "2026-12-11T05:52:02+00:00"
+      "observed_at": "2026-12-12T05:53:07+00:00"
     },
     {
       "arxiv_id": "2610.22471",
       "upvotes": 133,
       "observed_at": "2026-12-08T01:59:39+00:00"
-    },
-    {
-      "arxiv_id": "2612.02428",
-      "upvotes": 128,
-      "observed_at": "2026-12-03T15:03:30+00:00"
     },
     {
       "arxiv_id": "2612.04362",
@@ -585,8 +599,8 @@
     },
     {
       "arxiv_id": "2612.05429",
-      "upvotes": 195,
-      "observed_at": "2026-12-11T05:52:02+00:00"
+      "upvotes": 194,
+      "observed_at": "2026-12-12T05:53:07+00:00"
     },
     {
       "arxiv_id": "2612.11222",
@@ -597,6 +611,16 @@
       "arxiv_id": "2506.01844",
       "upvotes": 173,
       "observed_at": "2026-12-11T05:52:02+00:00"
+    },
+    {
+      "arxiv_id": "2601.23265",
+      "upvotes": 230,
+      "observed_at": "2026-12-12T05:53:07+00:00"
+    },
+    {
+      "arxiv_id": "2612.17181",
+      "upvotes": 122,
+      "observed_at": "2026-12-12T05:53:07+00:00"
     }
   ]
 }
