@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-12-12T05:53:07+00:00",
+  "updated_at": "2026-12-13T04:26:16+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
     {
@@ -50,8 +50,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": null,
-        "per_day": null
+        "change": 0,
+        "per_day": 0.0
       }
     },
     {
@@ -161,7 +161,7 @@
       "keywords": [
         "Vision & multimodal"
       ],
-      "upvotes": 194,
+      "upvotes": 200,
       "published_at": "2026-12-02T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
@@ -187,8 +187,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": -1,
-        "per_day": -1.0
+        "change": 6,
+        "per_day": 6.4
       }
     },
     {
@@ -482,7 +482,7 @@
         "RL & feedback",
         "Vision & multimodal"
       ],
-      "upvotes": 122,
+      "upvotes": 129,
       "published_at": "2026-12-09T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2612.17181",
       "arxiv_url": "https://arxiv.org/abs/2612.17181",
@@ -510,8 +510,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": null,
-        "per_day": null
+        "change": 7,
+        "per_day": 7.4
       }
     }
   ],
@@ -545,32 +545,27 @@
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-12-12T05:53:07+00:00"
+      "observed_at": "2026-12-13T04:26:16+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-12-12T05:53:07+00:00"
+      "observed_at": "2026-12-13T04:26:16+00:00"
     },
     {
       "arxiv_id": "2412.20138",
       "upvotes": 177,
-      "observed_at": "2026-12-12T05:53:07+00:00"
+      "observed_at": "2026-12-13T04:26:16+00:00"
     },
     {
       "arxiv_id": "2605.03042",
       "upvotes": 162,
-      "observed_at": "2026-12-12T05:53:07+00:00"
-    },
-    {
-      "arxiv_id": "2603.16790",
-      "upvotes": 172,
-      "observed_at": "2026-12-04T20:50:41+00:00"
+      "observed_at": "2026-12-13T04:26:16+00:00"
     },
     {
       "arxiv_id": "2605.23904",
       "upvotes": 219,
-      "observed_at": "2026-12-12T05:53:07+00:00"
+      "observed_at": "2026-12-13T04:26:16+00:00"
     },
     {
       "arxiv_id": "2610.22471",
@@ -599,8 +594,8 @@
     },
     {
       "arxiv_id": "2612.05429",
-      "upvotes": 194,
-      "observed_at": "2026-12-12T05:53:07+00:00"
+      "upvotes": 200,
+      "observed_at": "2026-12-13T04:26:16+00:00"
     },
     {
       "arxiv_id": "2612.11222",
@@ -615,12 +610,12 @@
     {
       "arxiv_id": "2601.23265",
       "upvotes": 230,
-      "observed_at": "2026-12-12T05:53:07+00:00"
+      "observed_at": "2026-12-13T04:26:16+00:00"
     },
     {
       "arxiv_id": "2612.17181",
-      "upvotes": 122,
-      "observed_at": "2026-12-12T05:53:07+00:00"
+      "upvotes": 129,
+      "observed_at": "2026-12-13T04:26:16+00:00"
     }
   ]
 }
