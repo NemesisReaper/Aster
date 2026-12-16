@@ -1,59 +1,9 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-12-16T05:57:06+00:00",
+  "updated_at": "2026-12-16T21:03:54+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
-    {
-      "id": "arxiv:2601.23265",
-      "arxiv_id": "2601.23265",
-      "title": "PaperBanana: Automating Academic Illustration for AI Scientists",
-      "authors": [
-        "Dawei Zhu",
-        "Rui Meng",
-        "Yale Song",
-        "Xiyu Wei",
-        "Sujian Li",
-        "Tomas Pfister",
-        "Jinsung Yoon"
-      ],
-      "abstract": "Despite rapid advances in autonomous AI scientists powered by language models, generating publication-ready illustrations remains a labor-intensive bottleneck in the research workflow. To lift this burden, we introduce PaperBanana, an agentic framework for automated generation of publication-ready academic illustrations. Powered by state-of-the-art VLMs and image generation models, PaperBanana orchestrates specialized agents to retrieve references, plan content and style, render images, and iteratively refine via self-critique. To rigorously evaluate our framework, we introduce PaperBananaBench, comprising 292 test cases for methodology diagrams curated from NeurIPS 2025 publications, covering diverse research domains and illustration styles. Comprehensive experiments demonstrate that PaperBanana consistently outperforms leading baselines in faithfulness, conciseness, readability, and aesthetics. We further show that our method effectively extends to the generation of high-quality statistical plots. Collectively, PaperBanana paves the way for the automated generation of publication-ready illustrations.",
-      "category": "AI research",
-      "keywords": [
-        "Vision & multimodal",
-        "Generative models"
-      ],
-      "upvotes": 231,
-      "published_at": "2026-01-30T13:33:37.000Z",
-      "hf_url": "https://huggingface.co/papers/2601.23265",
-      "arxiv_url": "https://arxiv.org/abs/2601.23265",
-      "pdf_url": "https://arxiv.org/pdf/2601.23265",
-      "discussion_url": "https://huggingface.co/papers/2601.23265",
-      "tldr_20_words": "",
-      "summary_25_words": "Despite rapid advances in autonomous AI scientists powered by language models, generating publication-ready illustrations remains a labor-intensive bottleneck in the research workflow. To lift this burden, we introduce PaperBanana, an agentic framework for automated generation of publication-ready academic illustrations. Powered by state-of-the-art VLMs and image generation models, PaperBanana orchestrates specialized agents to retrieve references, plan content and style, render images, and iteratively refine via self-critique. To rigorously evaluate our framework, we introduce PaperBananaBench, comprising 292 test cases for methodology diagrams curated from NeurIPS 2025 publications, covering diverse research domains and illustration styles. Comprehensive experiments demonstrate that PaperBanana consistently outperforms leading baselines in faithfulness, conciseness, readability, and aesthetics. We further show that our method effectively extends to the generation of high-quality statistical plots. Collectively, PaperBanana paves the way for the automated generation of publication-ready illustrations.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Vision & multimodal",
-        "Generative models"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
-      }
-    },
     {
       "id": "arxiv:2605.23904",
       "arxiv_id": "2605.23904",
@@ -161,7 +111,7 @@
       "keywords": [
         "Vision & multimodal"
       ],
-      "upvotes": 198,
+      "upvotes": 188,
       "published_at": "2026-12-02T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
@@ -187,8 +137,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": -10,
+        "per_day": -15.9
       }
     },
     {
@@ -494,23 +444,76 @@
         "change": 0,
         "per_day": 0.0
       }
+    },
+    {
+      "id": "arxiv:2612.02442",
+      "arxiv_id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "category": "AI research",
+      "keywords": [
+        "Agents & tools",
+        "Memory & long context"
+      ],
+      "upvotes": 122,
+      "published_at": "2026-11-30T19:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2612.02442",
+      "arxiv_url": "https://arxiv.org/abs/2612.02442",
+      "pdf_url": "https://arxiv.org/pdf/2612.02442",
+      "discussion_url": "https://huggingface.co/papers/2612.02442",
+      "tldr_20_words": "",
+      "summary_25_words": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Agents & tools",
+        "Memory & long context"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": 2,
+        "per_day": 1.4
+      }
     }
   ],
   "trending_topics": [
     {
       "tag": "Vision & multimodal",
-      "count": 6
+      "count": 5
     },
     {
       "tag": "Agents & tools",
-      "count": 3
+      "count": 4
     },
     {
       "tag": "Evaluation",
       "count": 1
     },
     {
-      "tag": "Generative models",
+      "tag": "Memory & long context",
       "count": 1
     },
     {
@@ -522,27 +525,27 @@
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-12-16T05:57:06+00:00"
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-12-16T05:57:06+00:00"
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2412.20138",
       "upvotes": 177,
-      "observed_at": "2026-12-16T05:57:06+00:00"
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2605.03042",
       "upvotes": 162,
-      "observed_at": "2026-12-16T05:57:06+00:00"
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2605.23904",
       "upvotes": 218,
-      "observed_at": "2026-12-16T05:57:06+00:00"
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2612.04362",
@@ -551,8 +554,8 @@
     },
     {
       "arxiv_id": "2612.02442",
-      "upvotes": 120,
-      "observed_at": "2026-12-15T10:04:28+00:00"
+      "upvotes": 122,
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2612.03907",
@@ -561,8 +564,8 @@
     },
     {
       "arxiv_id": "2612.05429",
-      "upvotes": 198,
-      "observed_at": "2026-12-16T05:57:06+00:00"
+      "upvotes": 188,
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2612.11222",
@@ -572,7 +575,7 @@
     {
       "arxiv_id": "2506.01844",
       "upvotes": 173,
-      "observed_at": "2026-12-16T05:57:06+00:00"
+      "observed_at": "2026-12-16T21:03:54+00:00"
     },
     {
       "arxiv_id": "2601.23265",
