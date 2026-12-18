@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Hugging Face Daily Papers",
-  "updated_at": "2026-12-17T17:55:04+00:00",
+  "updated_at": "2026-12-18T17:42:56+00:00",
   "summary_provider": "Raw abstract fallback",
   "papers": [
     {
@@ -31,7 +31,7 @@
         "Agents & tools",
         "Evaluation"
       ],
-      "upvotes": 218,
+      "upvotes": 210,
       "published_at": "2026-05-21T20:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2605.23904",
       "arxiv_url": "https://arxiv.org/abs/2605.23904",
@@ -58,8 +58,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 0,
-        "per_day": 0.0
+        "change": -8,
+        "per_day": -8.1
       }
     },
     {
@@ -111,7 +111,7 @@
       "keywords": [
         "Vision & multimodal"
       ],
-      "upvotes": 190,
+      "upvotes": 184,
       "published_at": "2026-12-02T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2612.05429",
       "arxiv_url": "https://arxiv.org/abs/2612.05429",
@@ -137,8 +137,8 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 2,
-        "per_day": 2.3
+        "change": -6,
+        "per_day": -6.1
       }
     },
     {
@@ -241,74 +241,6 @@
       "upvote_velocity": {
         "change": 0,
         "per_day": 0.0
-      }
-    },
-    {
-      "id": "arxiv:2612.22396",
-      "arxiv_id": "2612.22396",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "authors": [
-        "Hao Ai",
-        "Qi Cai",
-        "Jingwen Chen",
-        "Yang Chen",
-        "Chengmin Gao",
-        "Zijian Gong",
-        "Dong Li",
-        "Yehao Li",
-        "Chang Liu",
-        "Tao Mei",
-        "Yingwei Pan",
-        "Yi Peng",
-        "Zhaofan Qiu",
-        "Zhen Shen",
-        "Leilei Shi",
-        "Liwu Xu",
-        "Jing Wang",
-        "Shipeng Wang",
-        "Yimeng Wang",
-        "Ting Yao",
-        "Kai Yu",
-        "Yiheng Zhang",
-        "Rui Zheng"
-      ],
-      "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
-      "category": "AI research",
-      "keywords": [
-        "Agents & tools",
-        "Memory & long context",
-        "RL & feedback"
-      ],
-      "upvotes": 183,
-      "published_at": "2026-12-13T19:00:00.000Z",
-      "hf_url": "https://huggingface.co/papers/2612.22396",
-      "arxiv_url": "https://arxiv.org/abs/2612.22396",
-      "pdf_url": "https://arxiv.org/pdf/2612.22396",
-      "discussion_url": "https://huggingface.co/papers/2612.22396",
-      "tldr_20_words": "",
-      "summary_25_words": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
-      "breakthrough": "",
-      "example_architecture": "Not specified in the abstract.",
-      "training_strategy": "Not specified in the abstract.",
-      "dataset_curation": "Not specified in the abstract.",
-      "tags": [
-        "Agents & tools",
-        "Memory & long context",
-        "RL & feedback"
-      ],
-      "reasoning": "Not specified in the abstract.",
-      "state_space_fusion": "Not specified in the abstract.",
-      "key_mechanism": "Not specified in the abstract.",
-      "evaluation": "Not specified in the abstract.",
-      "three_pillars": {
-        "core_breakthrough": "Not specified in the abstract.",
-        "methodological_novelty": "Not specified in the abstract.",
-        "empirical_validation": "Not specified in the abstract."
-      },
-      "summary_source": "abstract",
-      "upvote_velocity": {
-        "change": null,
-        "per_day": null
       }
     },
     {
@@ -459,6 +391,64 @@
       }
     },
     {
+      "id": "arxiv:2606.23050",
+      "arxiv_id": "2606.23050",
+      "title": "Unlimited OCR Works",
+      "authors": [
+        "Youyang Yin",
+        "Huanhuan Liu",
+        "YY",
+        "Qunyi Xie",
+        "Chaorun Liu",
+        "Shiqi Yang",
+        "Shaohua Wang",
+        "Zhanlong Liu",
+        "Hao Zou",
+        "Jinyue Chen",
+        "Shu Wei",
+        "Jingjing Wu",
+        "Mingxin Huang",
+        "Zhen Wu",
+        "Guibin Wang",
+        "Tengyu Du",
+        "Lei Jia"
+      ],
+      "abstract": "Recently, end-to-end OCR models, exemplified by DeepSeek OCR, have once again thrust OCR into the spotlight. A widely held view is that employing a large language model (LLM) as the decoder allows the model to leverage the prior distribution of language, leading to improved OCR performance. However, the downside is equally evident: as the output sequence lengthens, the accumulated KV cache drives up memory consumption and progressively slows down generation. This stands in stark contrast to humans, who exhibit no such decline in efficiency during long-horizon copying tasks. In this technical report, we propose Unlimited OCR, a model designed to emulate human parsing working memory. Taking DeepSeek OCR as the baseline, we replace all attention layers in the decoder with our proposed Reference Sliding Window Attention (R-SWA), which reduces attention computation costs while maintaining a constant KV cache throughout the entire decoding process. By combining the high compression rate of DeepSeek OCR's encoder with our constant KV cache design, Unlimited OCR can transcribe dozens of pages of documents in a single forward pass under a standard maximum length of 32K. More importantly, R-SWA is a general-purpose parsing attention mechanism - beyond OCR, it is equally applicable to tasks such as ASR, translation, etc. Codes and model weights are publicly available at http://github.com/baidu/Unlimited-OCR.",
+      "category": "AI research",
+      "keywords": [
+        "Memory & long context"
+      ],
+      "upvotes": 113,
+      "published_at": "2026-06-21T20:00:00.000Z",
+      "hf_url": "https://huggingface.co/papers/2606.23050",
+      "arxiv_url": "https://arxiv.org/abs/2606.23050",
+      "pdf_url": "https://arxiv.org/pdf/2606.23050",
+      "discussion_url": "https://huggingface.co/papers/2606.23050",
+      "tldr_20_words": "",
+      "summary_25_words": "Recently, end-to-end OCR models, exemplified by DeepSeek OCR, have once again thrust OCR into the spotlight. A widely held view is that employing a large language model (LLM) as the decoder allows the model to leverage the prior distribution of language, leading to improved OCR performance. However, the downside is equally evident: as the output sequence lengthens, the accumulated KV cache drives up memory consumption and progressively slows down generation. This stands in stark contrast to humans, who exhibit no such decline in efficiency during long-horizon copying tasks. In this technical report, we propose Unlimited OCR, a model designed to emulate human parsing working memory. Taking DeepSeek OCR as the baseline, we replace all attention layers in the decoder with our proposed Reference Sliding Window Attention (R-SWA), which reduces attention computation costs while maintaining a constant KV cache throughout the entire decoding process. By combining the high compression rate of DeepSeek OCR's encoder with our constant KV cache design, Unlimited OCR can transcribe dozens of pages of documents in a single forward pass under a standard maximum length of 32K. More importantly, R-SWA is a general-purpose parsing attention mechanism - beyond OCR, it is equally applicable to tasks such as ASR, translation, etc. Codes and model weights are publicly available at http://github.com/baidu/Unlimited-OCR.",
+      "breakthrough": "",
+      "example_architecture": "Not specified in the abstract.",
+      "training_strategy": "Not specified in the abstract.",
+      "dataset_curation": "Not specified in the abstract.",
+      "tags": [
+        "Memory & long context"
+      ],
+      "reasoning": "Not specified in the abstract.",
+      "state_space_fusion": "Not specified in the abstract.",
+      "key_mechanism": "Not specified in the abstract.",
+      "evaluation": "Not specified in the abstract.",
+      "three_pillars": {
+        "core_breakthrough": "Not specified in the abstract.",
+        "methodological_novelty": "Not specified in the abstract.",
+        "empirical_validation": "Not specified in the abstract."
+      },
+      "summary_source": "abstract",
+      "upvote_velocity": {
+        "change": null,
+        "per_day": null
+      }
+    },
+    {
       "id": "arxiv:2612.02442",
       "arxiv_id": "2612.02442",
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
@@ -480,7 +470,7 @@
         "Agents & tools",
         "Memory & long context"
       ],
-      "upvotes": 124,
+      "upvotes": 111,
       "published_at": "2026-11-30T19:00:00.000Z",
       "hf_url": "https://huggingface.co/papers/2612.02442",
       "arxiv_url": "https://arxiv.org/abs/2612.02442",
@@ -507,15 +497,15 @@
       },
       "summary_source": "abstract",
       "upvote_velocity": {
-        "change": 2,
-        "per_day": 2.3
+        "change": -13,
+        "per_day": -13.1
       }
     }
   ],
   "trending_topics": [
     {
       "tag": "Agents & tools",
-      "count": 5
+      "count": 4
     },
     {
       "tag": "Vision & multimodal",
@@ -532,47 +522,43 @@
     {
       "tag": "Reasoning",
       "count": 1
-    },
-    {
-      "tag": "RL & feedback",
-      "count": 1
     }
   ],
   "observations": [
     {
       "arxiv_id": "2509.22186",
       "upvotes": 184,
-      "observed_at": "2026-12-17T17:55:04+00:00"
+      "observed_at": "2026-12-18T17:42:56+00:00"
     },
     {
       "arxiv_id": "2503.11576",
       "upvotes": 178,
-      "observed_at": "2026-12-17T17:55:04+00:00"
+      "observed_at": "2026-12-18T17:42:56+00:00"
     },
     {
       "arxiv_id": "2412.20138",
       "upvotes": 177,
-      "observed_at": "2026-12-17T17:55:04+00:00"
+      "observed_at": "2026-12-18T17:42:56+00:00"
     },
     {
       "arxiv_id": "2605.03042",
       "upvotes": 162,
-      "observed_at": "2026-12-17T17:55:04+00:00"
+      "observed_at": "2026-12-18T17:42:56+00:00"
     },
     {
       "arxiv_id": "2605.23904",
-      "upvotes": 218,
-      "observed_at": "2026-12-17T17:55:04+00:00"
+      "upvotes": 210,
+      "observed_at": "2026-12-18T17:42:56+00:00"
     },
     {
       "arxiv_id": "2612.02442",
-      "upvotes": 124,
-      "observed_at": "2026-12-17T17:55:04+00:00"
+      "upvotes": 111,
+      "observed_at": "2026-12-18T17:42:56+00:00"
     },
     {
       "arxiv_id": "2612.05429",
-      "upvotes": 190,
-      "observed_at": "2026-12-17T17:55:04+00:00"
+      "upvotes": 184,
+      "observed_at": "2026-12-18T17:42:56+00:00"
     },
     {
       "arxiv_id": "2612.11222",
@@ -598,6 +584,11 @@
       "arxiv_id": "2612.22396",
       "upvotes": 183,
       "observed_at": "2026-12-17T17:55:04+00:00"
+    },
+    {
+      "arxiv_id": "2606.23050",
+      "upvotes": 113,
+      "observed_at": "2026-12-18T17:42:56+00:00"
     }
   ]
 }
